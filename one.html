@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather App</title>
+<link rel="icon" type="image/x-icon" href="icon.png">
+<style>
+    body {
+        background-image: url('black-clouds-field.jpg');
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-attachment: fixed;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    .card {
+        background-color: rgba(255, 255, 255, 0.85);
+        padding: 30px;
+        border-radius: 15px;
+        text-align: center;
+        width: 300px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    .search {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+
+    .search input {
+        font-size: 18px;
+        padding: 12px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        text-align: center;
+    }
+
+    .search input::placeholder {
+        font-size: 18px;
+    }
+
+    .search button {
+        font-size: 18px;
+        padding: 12px;
+        border-radius: 8px;
+        border: none;
+        background-color: #007BFF;
+        color: white;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .search button:hover {
+        background-color: #0056b3;
+    }
+
+    .temp {
+        font-size: 36px;
+        margin: 10px 0;
+    }
+
+    .city {
+        font-size: 24px;
+        margin: 5px 0 15px 0;
+    }
+
+    .details {
+        display: flex;
+        justify-content: space-around;
+        margin-top: 15px;
+    }
+
+    .details .col img {
+        width: 40px;
+        height: 40px;
+        margin-bottom: 5px;
+    }
+
+    .details .col p {
+        margin: 3px 0;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <!-- Search Section -->
+    <div class="search">
+        <input type="text" placeholder="Enter city name" spellcheck="false">
+        <button>Search</button>
+    </div>
+
+    <!-- Weather Display (no icon) -->
+    <h1 class="temp">--°C</h1>
+    <h2 class="city">City</h2>
+
+    <!-- Humidity & Wind -->
+    <div class="details">
+        <div class="col">
+            <img src="download.png" alt="Humidity">
+            <p class="humidity">--%</p>
+            <p>Humidity</p>
+        </div>
+        <div class="col">
+            <img src="wind.jpeg" alt="Wind Speed">
+            <p class="wind">-- km/h</p>
+            <p>Wind Speed</p>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+
